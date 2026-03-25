@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "train_ratio": 0.8,
+  "learning_rate": 0.01,
+  "epochs": 100000,
+  "hidden_size": 16,
+  "print_every": 1000,
+
+  "use_dropout": false,
+  "dropout_probability": 0.2,
+
+  "use_early_stopping": true,
+  "early_stopping_patience": 20,
+
+  "use_weight_decay": false,
+  "weight_decay": 0.001
+}
